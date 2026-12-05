@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PASSLESS | Passwordless Future</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>🤖 PASSLESS</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#login">Login</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+       <div class="hero-sticker">
+    <svg viewBox="0 0 220 220" width="180" role="img" aria-label="Cute AI robot mascot">
+        <defs>
+            <linearGradient id="robotColor" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="100%" stop-color="#bba5ff"/>
+            </linearGradient>
+        </defs>
+        <circle cx="110" cy="110" r="100" fill="#eee8ff"/>
+        <path d="M110 20 L110 37" stroke="#8057db" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="110" cy="15" r="8" fill="#8057db"/>
+        <rect x="42" y="53" width="136" height="112" rx="42" fill="url(#robotColor)" stroke="#8b6be0" stroke-width="5"/>
+        <rect x="56" y="69" width="108" height="75" rx="30" fill="#17143e"/>
+        <path d="M78 105 Q88 88 98 105 M122 105 Q132 88 142 105" fill="none" stroke="#a78bfa" stroke-width="7" stroke-linecap="round"/>
+        <path d="M96 122 Q110 134 124 122" fill="none" stroke="#60d9ff" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="35" cy="105" r="17" fill="#a78bfa" stroke="#8057db" stroke-width="4"/>
+        <circle cx="185" cy="105" r="17" fill="#a78bfa" stroke="#8057db" stroke-width="4"/>
+        <rect x="73" y="162" width="74" height="28" rx="14" fill="#8057db"/>
+        <path d="M95 177 L110 167 L125 177 L110 187 Z" fill="#ffffff"/>
+    </svg>
+</div>
+<div class="hero-content"></div>"
+        <p class="tagline">✨ THE FUTURE OF AUTHENTICATION</p>
+        <h1>Say Goodbye to <span>Passwords.</span></h1>
+        <p>Welcome to a safer, smarter and password-free digital world.</p>
+        <a href="#login" class="btn">Get Started 🚀</a>
+
+        <div class="sticker-row">
+            <div class="sticker">🔐<small>Secure</small></div>
+            <div class="sticker">⚡<small>Fast Login</small></div>
+            <div class="sticker">🛡️<small>Protected</small></div>
+            <div class="sticker">✨<small>Smart Access</small></div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <p class="tagline">💜 SIMPLE. SMART. SECURE.</p>
+        <h2>Why <span>Passwordless?</span></h2>
+        <p>
+            Traditional passwords are difficult to remember and
+            can be stolen. Our passwordless authentication system
+            makes login simple and secure using modern verification.
+        </p>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📧</div>
+                <h3>Email Login</h3>
+                <p>Sign in using a secure email link.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Better Security</h3>
+                <p>Enjoy a password-free login experience.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <h3>Smart Technology</h3>
+                <p>Experience modern authentication.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="login" id="login">
+        <div class="login-sticker">🔑</div>
+        <p class="tagline">🚀 YOUR SECURE SPACE</p>
+        <h2>Experience Passwordless Login</h2>
+        <p>Enter your email to get started.</p>
+<input type="email" id="email" placeholder="Enter your email">
+        <button type="button" id="googleLoginBtn">
+            Sign in with Google
+        </button>
+        <p id="message"></p>
+    </section>
+
+    <section id="dashboard" style="display: none;">
+        <h1>Welcome to PASSLESS! 🎉</h1>
+        <p>You have successfully signed in.</p>
+
+        <div class="dashboard-card">
+            <h2>👤 Your Account</h2>
+            <p id="userEmail"></p>
+            <p>Your account is secure. 🛡️</p>
+        </div>
+
+        <button id="logoutBtn">Logout</button>
+    </section>
+
+    <footer>
+        <p>🤖 Team Name: AlphaCrew | Team ID: 0023</p>
+        <p>© 2026 PASSLESS. All Rights Reserved.</p>
+        <p>✨ A Password-Free Future Starts Here.</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
